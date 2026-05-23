@@ -1,0 +1,60 @@
+Teste
+### 1. `📂 Selecionar Arquivo`
+- Abre a janela de seleção de arquivos do Windows.
+- Permite escolher apenas `.txt`, `.csv`, `.json` ou `.xml`.
+- Armazena o caminho do arquivo selecionado em `arquivo_selecionado`.
+- Atualiza o rótulo na interface com o nome do arquivo.
+- Registra no log: `Arquivo selecionado: ...`
+
+### 2. `👁 Visualizar Conteúdo`
+- Verifica se um arquivo foi selecionado.
+- Verifica se o arquivo ainda existe no disco.
+- Identifica o tipo pelo sufixo (`.csv`, `.json`, `.txt`, `.xml`).
+- Lê o arquivo usando a função adequada:
+  - `ler_csv()` para CSV
+  - `ler_json()` para JSON
+  - `ler_txt()` para TXT
+  - `ler_xml()` para XML
+- Exibe os dados em uma tabela na janela.
+- Limpa a tabela anterior antes de mostrar o novo conteúdo.
+- Registra no log: `O arquivo ... foi visualizado.`
+- Atualiza a barra de status com quantas linhas foram carregadas.
+
+### 3. `🔐 Copiar e Criptografar`
+- Verifica se um arquivo foi selecionado.
+- Abre um diálogo para escolher a pasta de destino.
+- Lê o arquivo original em bytes.
+- Gera um hash SHA-256 do conteúdo original.
+- Criptografa o conteúdo usando `Fernet` com a chave gerada na inicialização do programa.
+- Salva o arquivo criptografado com sufixo `.enc` na pasta de destino.
+- Salva um arquivo `.hash.txt` com:
+  - nome do arquivo original
+  - data/hora
+  - algoritmo
+  - hash SHA-256
+- Salva a chave de criptografia em um arquivo `.key` na mesma pasta.
+- Registra no log a operação de cópia/criptografia.
+- Mostra mensagem de sucesso para o usuário.
+
+### 4. `📋 Ver Log de Auditoria`
+- Abre o arquivo auditoria.txt com o programa padrão do Windows.
+- Se o log não existir, avisa que ainda não há log disponível.
+
+---
+
+## Componentes principais do sistema
+
+- `gravar_log(mensagem)`
+  - Adiciona linhas no arquivo auditoria.txt com data e hora.
+
+- `gerar_hash(conteudo_bytes)`
+  - Gera o hash SHA-256 do arquivo selecionado.
+
+- `criptografar_conteudo(conteudo_bytes)`
+  - Criptografa com `Fernet` usando a chave `CHAVE_CRIPTO`.
+
+- Interface gráfica
+  - Criada com `tkinter`
+  - Inclui botões, tabela de visualização e barra de status
+
+Se quiser, posso também explicar o que cada função faz internamente em mais detalhes.

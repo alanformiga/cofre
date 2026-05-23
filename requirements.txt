@@ -1,0 +1,4 @@
+# requirements.txt - Cofre de Dados
+# Para instalar: pip install -r requirements.txt
+
+cryptography

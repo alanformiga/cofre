@@ -1,0 +1,29 @@
+[22/05/2026 19:31:02] Sistema Iniciado
+[22/05/2026 19:40:38] Sistema Iniciado
+[22/05/2026 19:45:46] Sistema Iniciado
+[22/05/2026 19:46:50] Arquivo selecionado: C:/Users/Alan/Desktop/Salvo Bloco de notas/311 E Vagner/311 A, Vagner.txt
+[22/05/2026 19:46:56] O arquivo 311 A, Vagner.txt foi visualizado.
+[22/05/2026 19:47:03] O arquivo 311 A, Vagner.txt foi visualizado.
+[22/05/2026 19:49:47] Arquivo selecionado: C:/Users/Alan/Desktop/Salvo Bloco de notas/210 D Lilian/210 D Lilian.txt
+[22/05/2026 19:49:49] O arquivo 210 D Lilian.txt foi visualizado.
+[22/05/2026 19:50:20] O arquivo 210 D Lilian.txt foi visualizado.
+[22/05/2026 19:50:21] O arquivo 210 D Lilian.txt foi visualizado.
+[22/05/2026 19:50:44] Arquivo copiado de 'C:\Users\Alan\Desktop\Salvo Bloco de notas\210 D Lilian' para 'C:/Users/Alan/Desktop/Meu projeto Cenac Final' com criptografia. Hash gerado: f48e1b00fb87660c...
+[22/05/2026 19:51:11] O arquivo 210 D Lilian.txt foi visualizado.
+[22/05/2026 19:51:22] Arquivo selecionado: C:/Users/Alan/Desktop/Meu projeto Cenac Final/210 D Lilian.txt.hash.txt
+[22/05/2026 19:51:31] O arquivo 210 D Lilian.txt.hash.txt foi visualizado.
+[22/05/2026 19:56:54] Sistema Iniciado
+[22/05/2026 20:33:03] Sistema Iniciado
+[22/05/2026 20:33:42] Arquivo selecionado: C:/Users/Alan/Desktop/Teste cofre de dados.txt
+[22/05/2026 20:34:09] O arquivo Teste cofre de dados.txt foi visualizado.
+[22/05/2026 20:35:02] Arquivo copiado de 'C:\Users\Alan\Desktop' para 'C:/Users/Alan/Desktop' com criptografia. Hash gerado: c85b4abc821c36da...
+[22/05/2026 20:35:47] O arquivo Teste cofre de dados.txt foi visualizado.
+[22/05/2026 20:40:38] Arquivo selecionado: C:/Users/Alan/Desktop/teste.txt
+[22/05/2026 20:40:46] O arquivo teste.txt foi visualizado.
+[22/05/2026 20:41:21] Arquivo copiado de 'C:\Users\Alan\Desktop' para 'C:/Users/Alan/Desktop/cofre_de_dados' com criptografia. Hash gerado: 5f075d454f199e1c...
+[22/05/2026 20:58:52] Sistema Iniciado
+[22/05/2026 20:59:48] Arquivo selecionado: C:/Users/Alan/Desktop/teste.txt
+[22/05/2026 20:59:51] O arquivo teste.txt foi visualizado.
+[22/05/2026 21:00:18] Arquivo copiado de 'C:\Users\Alan\Desktop' para 'C:/Users/Alan/Desktop/Salvo Bloco de notas' com criptografia. Hash gerado: 5f075d454f199e1c...
+[22/05/2026 21:00:55] Arquivo descriptografado: 'teste.txt.enc' → 'DESCRIPTOGRAFADO_teste.txt' salvo em 'C:\Users\Alan\Desktop\Salvo Bloco de notas'
+[22/05/2026 21:01:14] Arquivo selecionado: C:/Users/Alan/Desktop/Salvo Bloco de notas/teste.txt.hash.txt
