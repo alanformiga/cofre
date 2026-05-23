@@ -23,7 +23,6 @@ import xml.etree.ElementTree as ET
 
 import os
 from pathlib import Path
-import shutil
 
 import hashlib
 from cryptography.fernet import Fernet
@@ -206,6 +205,28 @@ def criptografar_conteudo(conteudo_bytes: bytes) -> bytes:
         bytes: Conteúdo criptografado (ilegível)
     """
     return fernet.encrypt(conteudo_bytes)
+
+
+def obter_nome_original_enc(nome_enc: str) -> str:
+    """Retorna o nome original do arquivo removendo apenas a extensão final .enc."""
+    if nome_enc.lower().endswith(".enc"):
+        return nome_enc[:-4]
+    return nome_enc
+
+
+def ler_hash_arquivo(caminho_hash: str) -> str:
+    """Lê o arquivo .hash.txt e retorna o valor do hash SHA-256 encontrado."""
+    if not os.path.exists(caminho_hash):
+        return ""
+
+    with open(caminho_hash, "r", encoding="utf-8") as f:
+        for linha in f:
+            if linha.strip().lower().startswith("hash"):
+                partes = linha.split(":", 1)
+                if len(partes) > 1:
+                    return partes[1].strip()
+
+    return ""
 
 
 # =============================================================================
@@ -450,12 +471,36 @@ def descriptografar_arquivo():
         conteudo_original = fernet_descriptografar.decrypt(conteudo_criptografado)
 
         # --- Passo 7: Define o nome do arquivo de saída ---
-        # Remove o ".enc" do final para voltar ao nome original
-        # Exemplo: "teste.txt.enc" → "DESCRIPTOGRAFADO_teste.txt"
+        # Remove apenas a extensão final ".enc" para voltar ao nome original
         nome_enc = Path(caminho_enc).name
-        nome_original = nome_enc.replace(".enc", "")
+        nome_original = obter_nome_original_enc(nome_enc)
         pasta_saida = Path(caminho_enc).parent
         caminho_saida = pasta_saida / f"DESCRIPTOGRAFADO_{nome_original}"
+
+        # --- Verifica o hash se houver um arquivo .hash.txt correspondente ---
+        caminho_hash_padrao = pasta_saida / f"{nome_original}.hash.txt"
+        verificacao_hash = "Nenhuma verificação de hash foi realizada."
+
+        if caminho_hash_padrao.exists():
+            hash_esperado = ler_hash_arquivo(str(caminho_hash_padrao))
+            if hash_esperado:
+                hash_calculado = gerar_hash(conteudo_original)
+                if hash_calculado == hash_esperado:
+                    verificacao_hash = "Hash verificado com sucesso. Integridade confirmada."
+                else:
+                    verificacao_hash = (
+                        "Falha na verificação de hash. O arquivo descriptografado não corresponde ao hash registrado."
+                    )
+                    messagebox.showwarning(
+                        "⚠️ Verificação de hash falhou",
+                        "O arquivo descriptografado não corresponde ao hash registrado.\n"
+                        "O arquivo pode estar corrompido ou a chave/arquivo podem estar incorretos.\n"
+                        "O arquivo ainda será salvo para análise."
+                    )
+            else:
+                verificacao_hash = (
+                    "Arquivo .hash.txt encontrado, mas o valor do hash não pôde ser lido."
+                )
 
         # --- Passo 8: Salva o arquivo descriptografado ---
         with open(caminho_saida, "wb") as f:
@@ -464,7 +509,7 @@ def descriptografar_arquivo():
         # Registra a ação no log
         gravar_log(
             f"Arquivo descriptografado: '{nome_enc}' → 'DESCRIPTOGRAFADO_{nome_original}' "
-            f"salvo em '{pasta_saida}'"
+            f"salvo em '{pasta_saida}'. {verificacao_hash}"
         )
 
         # Mostra mensagem de sucesso
@@ -474,7 +519,7 @@ def descriptografar_arquivo():
             f"📄 Nome do arquivo gerado:\n"
             f"DESCRIPTOGRAFADO_{nome_original}\n\n"
             f"📁 Salvo na pasta:\n{pasta_saida}\n\n"
-            f"Agora você pode abrir o arquivo normalmente!"
+            f"{verificacao_hash}"
         )
 
         status_bar.config(text=f"✅ Arquivo descriptografado: DESCRIPTOGRAFADO_{nome_original}")
@@ -496,10 +541,12 @@ def abrir_log():
     """
     Abre o arquivo de auditoria no bloco de notas para visualização.
     """
-    if os.path.exists(ARQUIVO_LOG):
-        os.startfile(ARQUIVO_LOG)
-    else:
-        messagebox.showinfo("Log", "Nenhum log encontrado ainda.")
+    if not os.path.exists(ARQUIVO_LOG):
+        # Garante que o arquivo de log exista antes de tentar abrir
+        with open(ARQUIVO_LOG, "a", encoding="utf-8"):
+            pass
+
+    os.startfile(ARQUIVO_LOG)
 
 
 # =============================================================================

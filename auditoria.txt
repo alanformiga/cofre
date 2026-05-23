@@ -27,3 +27,26 @@
 [22/05/2026 21:00:18] Arquivo copiado de 'C:\Users\Alan\Desktop' para 'C:/Users/Alan/Desktop/Salvo Bloco de notas' com criptografia. Hash gerado: 5f075d454f199e1c...
 [22/05/2026 21:00:55] Arquivo descriptografado: 'teste.txt.enc' → 'DESCRIPTOGRAFADO_teste.txt' salvo em 'C:\Users\Alan\Desktop\Salvo Bloco de notas'
 [22/05/2026 21:01:14] Arquivo selecionado: C:/Users/Alan/Desktop/Salvo Bloco de notas/teste.txt.hash.txt
+[22/05/2026 21:30:44] Sistema Iniciado
+[22/05/2026 21:31:15] Arquivo selecionado: C:/Users/Alan/Desktop/Salvo Bloco de notas/522 E Vagner e leia/522 E.txt
+[22/05/2026 21:31:17] O arquivo 522 E.txt foi visualizado.
+[22/05/2026 21:32:16] Arquivo copiado de 'C:\Users\Alan\Desktop\Salvo Bloco de notas\522 E Vagner e leia' para 'C:/Users/Alan/Desktop/Pasta geral tudo/DFA Empreendimentos Imobiliários/Documentos de clientes/Alan Formiga/Para teste pytohn' com criptografia. Hash gerado: b02b0a84225a3116...
+[22/05/2026 21:32:34] Arquivo descriptografado: '522 E.txt.enc' → 'DESCRIPTOGRAFADO_522 E.txt' salvo em 'C:\Users\Alan\Desktop\Pasta geral tudo\DFA Empreendimentos Imobiliários\Documentos de clientes\Alan Formiga\Para teste pytohn'
+[22/05/2026 21:33:10] Arquivo selecionado: C:/Users/Alan/Desktop/Pasta geral tudo/DFA Empreendimentos Imobiliários/Documentos de clientes/Alan Formiga/Para teste pytohn/DESCRIPTOGRAFADO_522 E.txt
+[22/05/2026 21:33:16] Arquivo selecionado: C:/Users/Alan/Desktop/Pasta geral tudo/DFA Empreendimentos Imobiliários/Documentos de clientes/Alan Formiga/Para teste pytohn/522 E.txt.hash.txt
+[22/05/2026 21:33:19] O arquivo 522 E.txt.hash.txt foi visualizado.
+[22/05/2026 21:39:50] Sistema Iniciado
+[22/05/2026 21:44:13] Sistema Iniciado
+[22/05/2026 21:44:14] Sistema Iniciado
+[22/05/2026 21:45:36] Sistema Iniciado
+[22/05/2026 21:45:46] Arquivo selecionado: C:/Users/Alan/Desktop/Pasta geral tudo/DFA Empreendimentos Imobiliários/Documentos de clientes/Alan Formiga/Para teste pytohn/resale.txt
+[22/05/2026 21:45:49] O arquivo resale.txt foi visualizado.
+[22/05/2026 21:46:09] Arquivo copiado de 'C:\Users\Alan\Desktop\Pasta geral tudo\DFA Empreendimentos Imobiliários\Documentos de clientes\Alan Formiga\Para teste pytohn' para 'C:/Users/Alan/Desktop/Pasta geral tudo/DFA Empreendimentos Imobiliários/Documentos de clientes/Alan Formiga/Para teste pytohn' com criptografia. Hash gerado: e5e4b704f07ef1ea...
+[22/05/2026 21:46:28] Arquivo descriptografado: 'resale.txt.enc' → 'DESCRIPTOGRAFADO_resale.txt' salvo em 'C:\Users\Alan\Desktop\Pasta geral tudo\DFA Empreendimentos Imobiliários\Documentos de clientes\Alan Formiga\Para teste pytohn'. Hash verificado com sucesso. Integridade confirmada.
+[22/05/2026 21:46:44] Arquivo selecionado: C:/Users/Alan/Desktop/Pasta geral tudo/DFA Empreendimentos Imobiliários/Documentos de clientes/Alan Formiga/Para teste pytohn/DESCRIPTOGRAFADO_resale.txt
+[22/05/2026 21:46:45] O arquivo DESCRIPTOGRAFADO_resale.txt foi visualizado.
+[22/05/2026 21:46:46] O arquivo DESCRIPTOGRAFADO_resale.txt foi visualizado.
+[22/05/2026 21:46:55] Arquivo selecionado: C:/Users/Alan/Desktop/Pasta geral tudo/DFA Empreendimentos Imobiliários/Documentos de clientes/Alan Formiga/Para teste pytohn/resale.txt.hash.txt
+[22/05/2026 21:46:57] O arquivo resale.txt.hash.txt foi visualizado.
+[22/05/2026 21:47:10] Arquivo selecionado: C:/Users/Alan/Desktop/Pasta geral tudo/DFA Empreendimentos Imobiliários/Documentos de clientes/Alan Formiga/Para teste pytohn/DESCRIPTOGRAFADO_resale.txt
+[22/05/2026 21:47:12] O arquivo DESCRIPTOGRAFADO_resale.txt foi visualizado.
